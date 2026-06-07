@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "83958011665",
+    "project_id": "sig-cafe-bc5de",
+    "storage_bucket": "sig-cafe-bc5de.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:83958011665:android:d0d5354cdd33accc0e5eb0",
+        "android_client_info": {
+          "package_name": "com.example.sig_cafe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD0z1xpec19-8IiP4Lo0cx6ZE0T7EMDETI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
